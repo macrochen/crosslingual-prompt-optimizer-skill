@@ -19,7 +19,7 @@
 默认放置在共享 Skills 主目录：
 
 ```bash
-/Users/shi/.agents/skills/crosslingual-prompt-optimizer-skill
+~/.agents/skills/crosslingual-prompt-optimizer-skill
 ```
 
 目录中至少包含：
